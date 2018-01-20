@@ -20,10 +20,16 @@ When I was researching on how to get the video feeds I used my minimal Python sk
 # Heroku
 What's left is a place to host my Django app. My first instinct was to use my free AWS account. After about an hour in AWS, I decided it was too much effort for this tiny app. Then came Heroku on my search results. Heroku was so easy to use I was able to get my application running in no time. Here are the commands to use if you want to try deploying this in Heroku:
 
-> git clone https://github.com/t3knoid/genmagyartvm3u.git
-> cd genmagyartvm3u
-> heroku create
-> heroku buildpacks:set heroku:/python
-> heroku config:set DISABLE_COLLECTSTATIC=1
-> git push heroku master
-> heroku ps:scale web=1
+`git clone https://github.com/t3knoid/genmagyartvm3u.git`
+
+`cd genmagyartvm3u`
+
+`heroku create`
+
+`heroku buildpacks:set heroku:/python`
+
+`heroku config:set DISABLE_COLLECTSTATIC=1`
+
+`git push heroku master`
+
+`heroku ps:scale web=1`
