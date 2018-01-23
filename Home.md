@@ -33,3 +33,5 @@ What's left is to find service to host app for free. My first instinct was to us
 `git push heroku master`
 
 `heroku ps:scale web=1`
+
+The app is currently running in https://evening-stream-44213.herokuapp.com/m2tv/.
